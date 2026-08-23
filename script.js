@@ -49,6 +49,6 @@
     const phone = document.getElementById('phone').value || '—';
     const date = document.getElementById('date').value || '—';
     
-    const text = `Namaste! I'd like to book a wedding entry.\nName: ${name}\nPhone: ${phone}\nWedding date: ${date}\n Thanks`;
+    const text = `Namaste! I'd like to book a Decoration Entry .\nName: ${name}\nPhone: ${phone}\n On date: ${date}\n Thanks`;
     bookBtn.href = waLink(text);
   });
